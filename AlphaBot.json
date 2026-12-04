@@ -1,0 +1,10 @@
+{
+  "name": "AlphaBot",
+  "version": "2.0",
+  "authors": ["Mateus Ariel Leising Stock", "Felipe Winter"],
+  "description": "Bot de IA: radar lock, mira GuessFactor com arma virtual (circular/linear/estatistica), wave surfing, anti-gravidade no melee.",
+  "homepage": "",
+  "countryCodes": ["br"],
+  "platform": "JVM",
+  "programmingLang": "Java 11"
+}
